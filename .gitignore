@@ -1,0 +1,11 @@
+B8/
+records/
+*.csv
+*.zip
+*.log
+*.bin
+*.elf
+*.py
+__pycache__/
+build/
+.vscode/

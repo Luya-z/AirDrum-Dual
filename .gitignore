@@ -1,11 +1,12 @@
-B8/
+B8/vendor/
+B8/records/
+.venv/
 records/
 *.csv
 *.zip
 *.log
 *.bin
 *.elf
-*.py
 __pycache__/
 build/
 .vscode/
